@@ -59,7 +59,7 @@ class CalculatorArrayTest {
     //    Bien tren - true
     @Test
     public void testSumArray_CanBienTrenTrue() {
-        assertEquals(1005,  sumArray.array(new int[]{999,2,3}));
+        assertEquals(1004,  sumArray.array(new int[]{999,2,3}));
     }
 
     //    Bine tren - false
